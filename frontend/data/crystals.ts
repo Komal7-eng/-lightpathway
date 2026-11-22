@@ -1,0 +1,38 @@
+export const crystals = [
+  {
+    id: 1,
+    name: "Amethyst",
+    image: "/images/crystals/amethyst.png",
+    chakra: "Crown Chakra",
+    price: "₹1,499",
+    rating: 4.9,
+    description: "Promotes peace, intuition and spiritual growth.",
+  },
+  {
+    id: 2,
+    name: "Rose Quartz",
+    image: "/images/crystals/rose-quartz.png",
+    chakra: "Heart Chakra",
+    price: "₹1,299",
+    rating: 4.8,
+    description: "Encourages love, harmony and emotional healing.",
+  },
+  {
+    id: 3,
+    name: "Citrine",
+    image: "/images/crystals/citrine.png",
+    chakra: "Solar Plexus",
+    price: "₹1,699",
+    rating: 4.9,
+    description: "Invites abundance, joy and confidence.",
+  },
+  {
+    id: 4,
+    name: "Black Tourmaline",
+    image: "/images/crystals/black-tourmaline.png",
+    chakra: "Root Chakra",
+    price: "₹1,899",
+    rating: 5.0,
+    description: "Grounding, protection and energetic cleansing.",
+  },
+];
