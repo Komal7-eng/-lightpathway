@@ -14,8 +14,8 @@ export type NavItem = { label: string; href: string };
 export const mainNav: NavItem[] = [
   { label: "Home", href: "/" },
   { label: "Shop", href: "/shop" },
-  { label: "Healing Services", href: "/healing-services" },
-  { label: "Tarot Readings", href: "/tarot-readings" },
+  { label: "Healing", href: "/healing-services" },
+  { label: "Tarot", href: "/tarot-readings" },
   { label: "About", href: "/about" },
   { label: "Journal", href: "/journal" },
   { label: "Contact", href: "/contact" },
