@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Archived draft code, kept for reference only:
+    "_archive/**",
+    ".venv/**",
   ]),
 ]);
 

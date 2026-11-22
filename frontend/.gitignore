@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# python virtual environment (not part of the website)
+.venv/
+
+# but keep the example file so the setup is documented
+!.env.example
