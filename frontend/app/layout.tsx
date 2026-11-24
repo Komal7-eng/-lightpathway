@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Cinzel, Lato } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
 
 // Headings: Cinzel (variable font, so no weight list is needed)
 const cinzel = Cinzel({
@@ -49,6 +50,7 @@ export default function RootLayout({
         <Navbar />
         <div id="main-content" tabIndex={-1} className="outline-none">
           {children}
+          <Footer />
         </div>
       </body>
     </html>
