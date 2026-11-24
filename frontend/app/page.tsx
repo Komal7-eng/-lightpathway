@@ -4,6 +4,8 @@ import FeaturedCrystals from "@/components/sections/FeaturedCrystals";
 import HealingServices from "@/components/sections/HealingServices";
 import About from "@/components/sections/About";
 import Testimonials from "@/components/sections/Testimonials";
+import BlogHighlights from "@/components/sections/BlogHighlights";
+import WhatsAppCta from "@/components/sections/WhatsAppCta";
 
 export default function Home() {
   return (
@@ -14,6 +16,8 @@ export default function Home() {
       <HealingServices />
       <About />
       <Testimonials />
+      <BlogHighlights />
+      <WhatsAppCta />
     </main>
   );
 }
