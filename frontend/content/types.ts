@@ -6,7 +6,9 @@ export type Product = {
   imageAlt: string;
   description: string;
   chakra?: string;
-  /** Price in INR. Leave undefined to show "Enquire on WhatsApp". */
+  /** Intention ids from content/intentions.ts this product belongs to. */
+  intentions?: string[];
+  /** Price in INR. Leave undefined to show "Enquire on Instagram". */
   priceInr?: number;
 };
 
@@ -23,4 +25,6 @@ export type JournalPost = {
   excerpt: string;
   /** ISO date, e.g. "2026-12-01" */
   publishedAt: string;
+  /** Article text, one string per paragraph. */
+  body?: string[];
 };

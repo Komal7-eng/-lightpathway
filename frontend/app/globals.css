@@ -13,6 +13,7 @@
   --color-sage: #a8b8a3; /* Sage – soft accents, dividers */
   --color-lavender: #c9bed8; /* Muted Lavender – used sparingly */
   --color-gold: #c6a66b; /* Champagne Gold – accents, focus, fine lines */
+  --color-gold-deep: #876a2f; /* Deeper champagne gold – small text on ivory (4.7:1). Use --color-gold on dark green. */
   --color-clay: #c9a58b; /* Warm Clay – warm accents */
   --color-ink: #25302b; /* Main Text */
 
@@ -143,5 +144,5 @@
   font-weight: 700;
   letter-spacing: var(--tracking-eyebrow);
   text-transform: uppercase;
-  color: var(--color-gold);
+  color: var(--color-gold-deep);
 }

@@ -1,16 +1,18 @@
 import type { Metadata } from "next";
 import PageHeader from "@/components/ui/PageHeader";
-import PlaceholderNote from "@/components/ui/PlaceholderNote";
+import AboutStory from "@/components/sections/AboutStory";
+import { aboutPage } from "@/content/about-page";
 
 export const metadata: Metadata = {
-  title: "About LightPathWay",
+  title: aboutPage.metaTitle,
+  description: aboutPage.metaDescription,
 };
 
 export default function Page() {
   return (
     <main>
-      <PageHeader eyebrow="Our Story" title="About LightPathWay" />
-      <PlaceholderNote phase="Phase 3" />
+      <PageHeader {...aboutPage.header} />
+      <AboutStory />
     </main>
   );
 }
