@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   LightPathWay design system
+   Colours, type and motion tokens live here. Components use the generated
+   Tailwind classes (bg-ivory, text-botanical, font-heading, ...), never raw hex.
+   ========================================================================== */
+
+@theme {
+  /* Brand palette (exact values from the brand brief) */
+  --color-ivory: #f8f5ef; /* Warm Ivory – page background */
+  --color-botanical: #263b32; /* Deep Botanical Green – dark sections, primary buttons */
+  --color-sage: #a8b8a3; /* Sage – soft accents, dividers */
+  --color-lavender: #c9bed8; /* Muted Lavender – used sparingly */
+  --color-gold: #c6a66b; /* Champagne Gold – accents, focus, fine lines */
+  --color-gold-deep: #876a2f; /* Deeper champagne gold – small text on ivory (4.7:1). Use --color-gold on dark green. */
+  --color-clay: #c9a58b; /* Warm Clay – warm accents */
+  --color-ink: #25302b; /* Main Text */
+
+  /* Square, editorial feel: avoid pill buttons and soft rounded cards */
+  --radius-none: 0;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+
+  /* Letter-spacing for small uppercase labels */
+  --tracking-eyebrow: 0.28em;
+
+  /* Motion: slow, soft, never bouncy */
+  --ease-luxe: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-slow: 700ms;
+
+  /* Entrance animations. Pure CSS so content never depends on JavaScript to appear. */
+  --animate-fade-up: fade-up 1000ms var(--ease-luxe) both;
+  --animate-reveal: reveal 1600ms var(--ease-luxe) both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes reveal {
+    from {
+      opacity: 0;
+      transform: scale(1.05);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}
+
+/* Fonts are loaded by next/font in app/layout.tsx, which sets these variables */
+@theme inline {
+  --font-heading: var(--font-cinzel), "Times New Roman", serif;
+  --font-body: var(--font-lato), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-weight: 400;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: 0.02em;
+    color: var(--color-botanical);
+  }
+
+  ::selection {
+    background-color: var(--color-gold);
+    color: var(--color-botanical);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+
+  img {
+    -webkit-user-drag: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Shared layout helpers */
+@utility container-page {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+  @media (min-width: 1024px) {
+    padding-inline: 2.5rem;
+  }
+}
+
+@utility section-y {
+  padding-block: 5rem;
+  @media (min-width: 1024px) {
+    padding-block: 8rem;
+  }
+}
+
+/* Small uppercase label above headings */
+@utility eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-gold-deep);
+}
